@@ -5,4 +5,6 @@ This is a project to enable equipment located remotely from the operating positi
 Topology
 
 Remote client <---Lan---> ESP01 Server <---I2C---> Arduino ---> Power relays.
+
+
 ![](https://github.com/radi8/QtRemote/blob/master/images/QtRemote.png)
